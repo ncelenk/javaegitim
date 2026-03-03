@@ -1,0 +1,27 @@
+===Project Entry===
+Project Name:myApp
+Team Leader:Nehir
+Team Size:2-4
+Project Type:web
+Start Date:03/03/2026
+Record Time:03//03/2026 23:15:24
+=======================
+
+===Project Entry===
+Project Name:myApp2
+Team Leader:Nehir
+Team Size:2-4
+Project Type:web
+Start Date:03/03/2026
+Record Time:03//03/2026 23:18:29
+=======================
+
+===Project Entry===
+Project Name:myApp2
+Team Leader:NehirÇ
+Team Size:5-7
+Project Type:web
+Start Date:03/03/2026
+Record Time:03//03/2026 23:18:49
+=======================
+
